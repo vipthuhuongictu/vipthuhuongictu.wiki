@@ -10,6 +10,9 @@ Những mẫu thiết kế đơn giản nhưng đem lại hiệu quả không ng
 [thiết kế website doanh nghiệp](onme.vn/thiet-ke-website-doanh-nghiep-cong-ty-c5.html): Mầu săc và giao diện kỹ thuật được áp dụng là dùng một bảng mầu nhỏ áp dụng xuyên xuốt trong thiết kế, vừa tạo được sự nổi bật và phù hợp với một vài yếu tố phong thủy, điều này không có nghĩa là chỉ chọn một mầu đen trắng nhạt nhẽo mẫu sắc là thứ gây ấn tượng mạnh nhất trong thiết kế web đơn giản.
 
 Công ty cổ phần ONME
+
 Địa chỉ: Tòa nhà Licogi13, 164 Khuất Duy Tiến, Thanh Xuân, HN.
+
 Điện thoại: 0466828342
+
 Hotline: 0965 173 888
